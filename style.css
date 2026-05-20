@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #0a0a0a;
+    color: white;
+    scroll-behavior: smooth;
+  }
+  
+  /* NAV */
+  nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.8);
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+  }
+  
+  nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+  }
+  
+  nav a {
+    color: #aaa;
+    text-decoration: none;
+  }
+  
+  nav a:hover {
+    color: #c8f542;
+  }
+  
+  .logo {
+    color: #c8f542;
+  }
+  
+  /* SECTIONS */
+  section {
+    padding: 100px 40px;
+    text-align: center;
+  }
+  
+  /* HERO */
+  #hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  
+  h1 {
+    font-size: 60px;
+  }
+  
+  span {
+    color: #c8f542;
+  }
+  
+  /* GRID */
+  .grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  /* CARD */
+  .card {
+    background: #111;
+    padding: 20px;
+    width: 220px;
+    border: 1px solid #222;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    border-color: #c8f542;
+  }
+  
+  /* PROJECT */
+  .project button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #c8f542;
+    border: none;
+    cursor: pointer;
+  }
+  
+  /* FADE ANIMATION */
+  .fade {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+  }
+  
+  .fade.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .contact-card {
+    background: #111;
+    padding: 20px;
+    width: 220px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid #222;
+    transition: 0.3s;
+  }
+  
+  .contact-card:hover {
+    transform: translateY(-6px);
+    border-color: #c8f542;
+    color: #c8f542;
+  }
