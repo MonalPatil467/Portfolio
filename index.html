@@ -1,187 +1,353 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Monal Portfolio</title>
+
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<nav>
-  <h2 class="logo">Monal</h2>
-  <ul>
-    <li><a href="#hero">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#certificates">Certificates</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+  <!-- NAVBAR -->
+  <nav>
+    <h2 class="logo">Monal Pankaj Patil</h2>
 
-<!-- HERO -->
-<section id="hero" class="fade hero-container">
-  <div class="hero-text">
-    <h1>Hi, I'm <span>Monal</span></h1>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#experience">Experience</a></li>
+    </ul>
+  </nav>
 
-    <p class="intro">
-      Backend Developer specializing in Java and Spring Boot. 
-      I build scalable APIs and backend systems with a focus on performance, clean architecture, and real-world problem solving.
+  <!-- HERO -->
+  <section id="hero" class="fade">
+
+    <div class="hero-container">
+
+      <div class="hero-text">
+
+        <h1>
+          Hi, I'm <span>Monal</span>
+        </h1>
+
+        <p class="intro">
+          Backend Developer specializing in Java and Spring Boot.
+          I build scalable backend systems, REST APIs, and modern applications
+          focused on clean architecture and performance.
+        </p>
+
+        <button onclick="scrollToSection('projects')">
+          View Projects
+        </button>
+
+      </div>
+
+      <div class="hero-image">
+
+        <!-- ADD YOUR PHOTO HERE -->
+        <img src="monalImage.jpeg" alt="Monal">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="fade">
+
+    <h2>About Me</h2>
+
+    <p class="about-text">
+      Backend developer focused on Java and Spring Boot with strong interest
+      in scalable systems and API development.
+
+      I enjoy building real-world applications, exploring microservices architecture,
+      and improving problem-solving skills through continuous learning and projects.
+
+      Currently focused on backend engineering, system design, and modern technologies.
     </p>
 
-    <button onclick="scrollToSection('projects')">View Work</button>
+  </section>
+
+  <!-- EDUCATION -->
+<section id="education" class="fade">
+
+  <h2>Education</h2>
+
+  <div class="education-box">
+
+    <div class="education-item">
+      <h3>R. C. Patel Institute of Technology</h3>
+
+      <p>
+        B.Tech in Computer Engineering <br>
+        Currently in 3rd Year <br>
+        CGPA: 8.22
+      </p>
+    </div>
+
+    <div class="education-item">
+      <h3>Kendriya Vidyalaya</h3>
+
+      <p>
+        Class 12 (PCM) – 80% <br>
+        Class 10 – 93%
+      </p>
+    </div>
+
   </div>
 
-  <div class="hero-image">
-    <img src="your-photo.jpg" alt="Monal">
-  </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about" class="fade">
-  <h2>About Me</h2>
-
-  <p class="about-text">
-    I am a passionate backend developer with a strong interest in building scalable and efficient systems. 
-    My core expertise lies in Java and Spring Boot, where I focus on designing RESTful APIs and working with microservices architecture.
-    <br><br>
-    I enjoy solving real-world problems and continuously improving my technical skills by working on projects and exploring new technologies like Kafka and Spring AI. 
-    Along with backend development, I also focus on writing clean, maintainable code and understanding system design concepts.
-    <br><br>
-    I am actively looking for opportunities where I can contribute, learn, and grow as a software developer.
-  </p>
-</section>
-
-<!-- SKILLS -->
+  <!-- SKILLS -->
 <section id="skills" class="fade">
+
   <h2>Skills</h2>
 
   <div class="grid">
 
+    <!-- LANGUAGES -->
+
     <div class="card">
       <h3>Languages</h3>
-      <p>Java, SQL</p>
+
+      <p>
+        Java
+      </p>
     </div>
+
+    <!-- BACKEND -->
 
     <div class="card">
       <h3>Backend</h3>
-      <p>Spring Boot, REST APIs, Microservices</p>
+
+      <p>
+        Spring Boot <br>
+        REST APIs <br>
+        Spring MVC <br>
+        Spring Data JPA <br>
+        Hibernate
+      </p>
     </div>
 
-    <div class="card">
-      <h3>Messaging</h3>
-      <p>Apache Kafka, Event-driven systems</p>
-    </div>
+    <!-- DATABASE -->
 
     <div class="card">
-      <h3>DevOps</h3>
-      <p>Docker, Kubernetes, Git</p>
+      <h3>Databases</h3>
+
+      <p>
+        MySQL <br>
+        PostgreSQL
+      </p>
     </div>
 
+    <!-- TOOLS -->
+
     <div class="card">
-      <h3>Emerging Tech</h3>
-      <p>Spring AI</p>
+      <h3>Tools & DevOps</h3>
+
+      <p>
+        Git <br>
+        Docker <br>
+        Kubernetes
+      </p>
+    </div>
+
+    <!-- AI -->
+
+    <div class="card">
+      <h3>AI & Emerging Tech</h3>
+
+      <p>
+        Spring AI
+      </p>
     </div>
 
   </div>
+
 </section>
 
-<!-- LANGUAGES -->
-<section id="languages" class="fade">
-  <h2>Languages</h2>
-
-  <div class="grid">
-    <div class="card">Hindi</div>
-    <div class="card">English</div>
-    <div class="card">Marathi</div>
-    <div class="card">German (A1)</div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
+ <!-- PROJECTS -->
 <section id="projects" class="fade">
+
   <h2>Projects</h2>
 
   <div class="grid">
 
+    <!-- SMART CROP -->
+
     <div class="card project">
+
       <h3>Smart Crop Recommendation System</h3>
+
       <p>
-        Built using Spring Boot and REST APIs to recommend suitable crops based on environmental conditions.
+        Backend application built using Spring Boot and REST APIs
+        to recommend suitable crops based on environmental and soil conditions.
       </p>
+
+      <div class="tech-stack">
+        Java • Spring Boot • REST APIs • MySQL
+      </div>
+
+      <div class="project-buttons">
+
+        <a href="https://github.com/MonalPatil467/CropRecommendation" target="_blank">
+          <button>GitHub</button>
+        </a>
+
+      </div>
+
     </div>
+
+    <!-- ROUTEWISE -->
 
     <div class="card project">
-      <h3>Microservices Architecture System</h3>
+
+      <div class="status">Ongoing Project</div>
+
+      <h3>RouteWise</h3>
+
       <p>
-        Designed scalable backend services using Spring Boot and Docker with multiple independent services.
+        Smart route optimization and travel planning platform focused
+        on reducing travel time and improving route efficiency
+        using scalable backend architecture.
       </p>
+
+      <div class="tech-stack">
+        Java • Spring Boot • REST APIs • MySQL
+      </div>
+
+      <div class="project-buttons">
+
+        <a href="https://github.com/MonalPatil467/RouteWise" target="_blank">
+          <button>GitHub</button>
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- LOVABLE CLONE -->
+
+    <div class="card project">
+
+      <div class="status">Ongoing Project</div>
+
+      <h3>Lovable Clone</h3>
+
+      <p>
+        AI-powered web application inspired by Lovable,
+        focused on generating modern UI components and improving
+        frontend development workflow using intelligent automation.
+      </p>
+
+      <div class="tech-stack">
+        Java • Spring Boot • AI Integration • REST APIs
+      </div>
+
+      <div class="project-buttons">
+
+        <a href="https://github.com/MonalPatil467/LovableClone" target="_blank">
+          <button>GitHub</button>
+        </a>
+
+      </div>
+
     </div>
 
   </div>
-</section>
 
+</section>  
+  
 <!-- EXPERIENCE -->
+
 <section id="experience" class="fade">
-  <h2>Experience</h2>
 
-  <div class="card large">
-    <h3>Backend Development Intern</h3>
+  <h2>Internship Experience</h2>
+
+  <div class="experience-box">
+
+    <h3>Hindustan Aeronautics Limited (HAL)</h3>
+
     <p>
-      Completed internship where I worked on backend development using Java and Spring Boot. 
-      Developed REST APIs and gained hands-on experience with real-world application architecture.
+      Worked as an intern in the IT Department of Hindustan Aeronautics Limited (HAL), Nashik.
+      Gained practical exposure to enterprise systems, technical workflows,
+      and real-world industrial IT operations while understanding large-scale organizational infrastructure.
     </p>
-  </div>
-</section>
-
-<!-- CERTIFICATES -->
-<section id="certificates" class="fade">
-  <h2>Certificates</h2>
-
-  <div class="grid">
-
-    <div class="card">
-      <h3>Goethe A1 German</h3>
-      <p>Goethe Institute</p>
-    </div>
-
-    <div class="card">
-      <h3>NPTEL Java</h3>
-      <p>Score: 96%</p>
-    </div>
-
-    <div class="card">
-      <h3>NPTEL DBMS</h3>
-      <p>Score: 55%</p>
-    </div>
 
   </div>
+
 </section>
+
 
 <!-- CONTACT -->
 <section id="contact" class="fade">
+
   <h2>Contact</h2>
 
-  <div class="contact-links">
+  <div class="contact-container">
 
-    <a href="https://github.com/MonalPatil467" target="_blank" class="contact-card">
-      <h3>GitHub</h3>
-    </a>
+    <p>
+      Email:
+      <a href="monalpankajpatil@gmail.com">
+        monalpankajpatil@gmail.com
+      </a>
+    </p>
 
-    <a href="https://linkedin.com/in/monal-patil" target="_blank" class="contact-card">
-      <h3>LinkedIn</h3>
-    </a>
+    <p>
+      Phone:
+      <a href="tel:+91 9664234862">
+        +91 9664234862
+      </a>
+    </p>
 
-    <a href="https://leetcode.com/u/monal_patil10" target="_blank" class="contact-card">
-      <h3>LeetCode</h3>
-    </a>
+    <div class="contact-links">
+
+      <a href="https://github.com/MonalPatil467"
+         target="_blank"
+         class="contact-card">
+
+        <h3>GitHub</h3>
+
+      </a>
+
+      <a href="https://www.linkedin.com/in/monal-patil"
+         target="_blank"
+         class="contact-card">
+
+        <h3>LinkedIn</h3>
+
+      </a>
+
+      <a href="https://leetcode.com/u/monal_patil10"
+         target="_blank"
+         class="contact-card">
+
+        <h3>LeetCode</h3>
+
+      </a>
+
+    </div>
 
   </div>
+
 </section>
 
-<script src="script.js"></script>
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Monal Patil</p>
+  </footer>
+
+  <script src="script.js"></script>
+
 </body>
+
 </html>
